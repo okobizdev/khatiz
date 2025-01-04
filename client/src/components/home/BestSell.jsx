@@ -45,14 +45,14 @@ const BestSell = () => {
   return productList.length > 0 ? ( // Conditionally render if products are available
     <section className="py-14 lg:pt-28 font-inter px-3 2xl:px-0 bg-[#F6F6F7]">
       <Containar>
-        <div>
+        <div className="border p-5">
           <div className="flex flex-wrap justify-between items-center border-b pb-3">
             <div className="px-2">
-              <p className="flex items-center gap-2 text-secendary text-sm">
-                <FaLuggageCart className="bg-secendary font-bold text-2xl p-1 rounded-full text-white" />
+              <p className="flex items-center gap-2 text-primary text-sm">
+                <FaLuggageCart className="bg-primary font-bold text-2xl p-1 rounded-full text-white" />
                 This Month
               </p>
-              <h3 className="text-[24px] mr-3 lg:text-2xl text-texthead mt-1 uppercase font-bold">
+              <h3 className="text-[16px] mr-3 lg:text-[18px] text-gray-800 mt-1 uppercase font-semibold">
                 Best Selling
               </h3>
             </div>
@@ -111,13 +111,13 @@ const BestSell = () => {
               ))}
             </Swiper>
             <motion.div
-              className="swiper-button-next1 z-20 absolute rounded-full right-1 -top-20 -translate-y-1/2 w-10 h-10 border bg-white 
+              className="swiper-button-next1 z-20 absolute right-1 -top-20 -translate-y-1/2 w-8 h-8 border bg-white 
             hover:bg-primary transition-all ease-linear hover:text-white cursor-pointer hover:border-primary border-[#b6b5b2] flex justify-center items-center text-[#858380]"
             >
               <FaChevronRight className="text-xs" />
             </motion.div>
             <motion.div
-              className="swiper-button-prev1 absolute z-20 rounded-full right-14 -top-20 -translate-y-1/2 w-10 h-10 border bg-white 
+              className="swiper-button-prev1 absolute z-20 right-14 -top-20 -translate-y-1/2 w-8 h-8 border bg-white 
             hover:bg-primary transition-all ease-linear hover:text-white cursor-pointer hover:border-primary border-[#b6b5b2] flex justify-center items-center text-[#858380]"
             >
               <FaChevronLeft className="text-xs" />
@@ -126,7 +126,7 @@ const BestSell = () => {
           <div className="flex justify-center">
             <p
               onClick={() => navigate("/shop/mega-sale")}
-              className="mt-12 px-10 py-2 hover:opacity-60 cursor-pointer font-medium text-base rounded-md bg-secendary text-white transition-all ease-linear duration-200"
+              className="mt-12 px-6 text-sm py-2 hover:opacity-60 cursor-pointer font-medium  bg-gray-900 text-white transition-all ease-linear duration-200"
             >
               Show All
             </p>

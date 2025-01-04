@@ -41,8 +41,8 @@ export default {
         inter: ["Inter", "sans-serif"],
       },
       colors: {
-        primary: "#ff8650",
-        secendary: "#f02757",
+        primary: "#1EC7ED",
+        secendary: "#f2983e",
         danger: "#173443",
         bancolor: "#FEF7F7",
         textgray: "#7C6D65",

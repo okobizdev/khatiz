@@ -114,14 +114,14 @@ const Navbar = () => {
         className="bla bla bla"
       >
         <div className="font-inter h-screen overflow-scroll">
-          <div className="py-4 px-7 flex justify-between items-center bg-primary">
+          <div className="py-4 px-7 flex justify-between items-center shadow">
             <Link className="flex items-baseline" to="/">
               <div className="flex gap-2 items-center">
                 <img className="w-20" src={logo} />
               </div>
             </Link>
             <div onClick={() => toggleDrawer()}>
-              <MdOutlineClose className="text-xl text-white cursor-pointer " />
+              <MdOutlineClose className="text-xl text-red-500 cursor-pointer " />
             </div>
           </div>
           <div className="px-7 bg-gray-200">
@@ -468,7 +468,7 @@ const Navbar = () => {
           </div>
         </div>
       </Drawer>
-      <nav className="mx-auto font-inter shadow-sm bg-primary px-5 md:px-1 xl:px-0 md:pt-2 lg:pt-0">
+      <nav className="mx-auto font-inter shadow-sm bg-white px-5 md:px-1 xl:px-0 md:pt-2 lg:pt-0">
         {/* Main Navigation */}
         <div className="relative px-2 lg:px-0">
           {/* <Containar> */}
@@ -479,18 +479,14 @@ const Navbar = () => {
               <div className="flex items-center justify-between gap-10 lg:gap-14">
                 <Link to="/" className="flex items-center">
                   <div className="py-2 flex items-center">
-                    <img
-                      src={logo}
-                      alt="Logo"
-                      className="w-28 md:w-20 xl:w-48"
-                    />
+                    <img src={logo} alt="Logo" className="w-28 md:w-20" />
                   </div>
                 </Link>
                 {/* Search Bar for Desktop */}
-                <div className="hidden md:flex items-center border">
+                <div className="hidden md:flex items-center uppercase bg-primary text-white">
                   <div
                     onClick={toggleDrawer}
-                    className="group flex items-center gap-x-2  px-2 xl:px-5 py-1 xl:py-2 cursor-pointer  text-white"
+                    className="group flex items-center gap-x-2  px-2 xl:px-4 py-1 xl:py-2 cursor-pointer"
                   >
                     {/* <HiOutlineMenuAlt1 className="text-xl lg:text-3xl group-hover:scale-110 duration-200" /> */}
                     <span className="text-sm">Categories</span>
@@ -499,19 +495,19 @@ const Navbar = () => {
                 </div>
               </div>
 
-              <div className="hidden md:flex text-white font-semibold text-xl">
+              <div className="hidden md:flex  font-semibold">
                 {/* <Search /> */}
-                Welcome To Tech10
+                Welcome To Khatiz Mart
               </div>
 
-              <div className="hidden md:flex items-center space-x-4 text-white">
+              <div className="hidden md:flex items-center space-x-4">
                 <div className="flex gap-2 xl:gap-5 items-center border-r px-2 xl:px-5">
                   <div>
-                    <p className="text-sm text-gray-00 text-right">
-                      Call Us Now
+                    <p className="text-[12px] text-gray-700 text-right uppercase">
+                      Call Anytime
                     </p>
-                    <a className="text-white" href="tel:+8801954218918 ">
-                      01954218918
+                    <a className="" href="tel:+8801711142955">
+                      01711142955
                     </a>
                   </div>
                   <div className="bg-[#eaeaec] w-10 h-10 rounded-full flex items-center justify-center">
@@ -532,7 +528,7 @@ const Navbar = () => {
 
               <div
                 onClick={toggleDrawer}
-                className="group flex md:hidden items-center gap-x-2  px-2 xl:px-5 py-1 xl:py-2 rounded cursor-pointer border  text-white"
+                className="group flex md:hidden items-center gap-x-2  px-2 xl:px-5 py-1 xl:py-2 rounded cursor-pointer border  bg-primary text-white"
               >
                 <HiOutlineMenuAlt3 className="text-xl lg:text-3xl group-hover:scale-110 duration-200" />
                 <span className="text-sm hidden lg:block">Categories</span>
@@ -542,7 +538,7 @@ const Navbar = () => {
           </div>
           {/* </Containar> */}
 
-          <div className="border-t border-t-gray-600 py-2 hidden sm:block">
+          <div className="border-t border-t-gray-600 py-2 hidden sm:block bg-primary">
             {/* <Containar> */}
             <div className="flex justify-between max-w-[900px] lg:max-w-screen-lg xl:max-w-screen-xl  mx-auto">
               <ul className="hidden sm:flex items-center gap-x-5 xl:gap-x-10 uppercase px-5 xl:px-10 py-3">
@@ -553,7 +549,7 @@ const Navbar = () => {
                       className={({ isActive }) =>
                         isActive
                           ? "font-medium text-sm underline"
-                          : "font-medium text-sm text-white  duration-200"
+                          : "font-medium text-sm duration-200"
                       }
                     >
                       {item.name}
@@ -566,10 +562,10 @@ const Navbar = () => {
 
               <Link
                 to="/shop"
-                className="bg-secendary px-5 py-3 text-white block md:hidden lg:block"
+                className="bg-primary px-5 py-3 text-white block md:hidden lg:block text-sm"
               >
                 Discount Now{" "}
-                <span className="bg-white text-secendary px-5 py-1 rounded-full">
+                <span className="bg-white text-primary px-5 py-1 rounded-full">
                   Sale
                 </span>
               </Link>

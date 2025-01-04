@@ -317,7 +317,7 @@ const CheckoutForm = () => {
   }, []);
 
   return (
-    <section className="pb-20 font-inter bg-[#FEF6F6]">
+    <section className="py-20 font-inter bg-[#FEF6F6]">
       {cartItems?.length > 0 ? (
         <Containar>
           <div>
@@ -390,130 +390,6 @@ const CheckoutForm = () => {
                         শিপিং ঠিকানা
                       </h2>
 
-                      {/* <div className="w-full flex items-start flex-wrap justify-between">
-                        <div className="w-full lg:w-[49%] lg:mt-0 mt-5">
-                          <select
-                            onChange={handleChange}
-                            className={`w-full py-3  px-3 h-12 leading-tight text-texthead transition border rounded-md appearance-none lg:pl-3 focus:shadow focus:placeholder-gray-600 focus:outline-none focus:ring-gray-600 focus:shadow-outline ${
-                              errors.district
-                                ? "border-red-500"
-                                : "border-border"
-                            }
-                            }`}
-                            name="district"
-                          >
-                            {city?.map((cityInfo) => (
-                              <option
-                                key={cityInfo?.city_id}
-                                value={JSON.stringify(cityInfo)}
-                              >
-                                {cityInfo?.city_name}{" "}
-                              </option>
-                            ))}
-                          </select>
-                          {errors.district && (
-                            <p className="text-red-500 text-sm mt-0.5">
-                              {errors.district}
-                            </p>
-                          )}
-                        </div>
-                        <div className="w-full lg:w-[49%] mt-5 lg:mt-0">
-                          <select
-                            onChange={handleChange}
-                            className={`w-full py-3  px-3  h-12 leading-tight text-texthead transition border rounded-md appearance-none lg:pl-3 focus:shadow focus:placeholder-gray-600 focus:outline-none focus:ring-gray-600 focus:shadow-outline ${
-                              errors.district
-                                ? "border-red-500"
-                                : "border-border"
-                            }
-                            }`}
-                            name="zone"
-                          >
-                            {loadingCity ? (
-                              <>
-                                <option value="">Zone ↓</option>
-                                <option value="">Loading...</option>
-                              </>
-                            ) : (
-                              <>
-                                <option value="">Zone ↓</option>
-
-                                {zonelist?.map((zoneInfo) => (
-                                  <option
-                                    key={zoneInfo?.zone_id}
-                                    value={JSON.stringify(zoneInfo)}
-                                  >
-                                    {zoneInfo?.zone_name}{" "}
-                                  </option>
-                                ))}
-                              </>
-                            )}
-                          </select>
-
-                          {errors.zone && (
-                            <p className="text-red-500 text-sm mt-0.5">
-                              {errors.zone}
-                            </p>
-                          )}
-                        </div>
-                      </div> */}
-
-                      {/* <div className="w-full flex items-start flex-wrap justify-between ">
-                        <div className="w-full lg:w-[49%] mt-5 lg:mt-0">
-                          <select
-                            onChange={handleChange}
-                            className={`w-full py-3  px-3 mt-2 h-12 leading-tight text-texthead transition border rounded-md appearance-none lg:pl-3 focus:shadow focus:placeholder-gray-600 focus:outline-none focus:ring-gray-600 focus:shadow-outline ${
-                              errors.district
-                                ? "border-red-500"
-                                : "border-border"
-                            }
-                            }`}
-                            name="area"
-                          >
-                            {loadingZone ? (
-                              <>
-                                <option value="">Area ↓</option>
-                                <option value="">Loading...</option>
-                              </>
-                            ) : (
-                              <>
-                                <option value="">Area ↓</option>
-                                {arealist?.map((areaInfo) => (
-                                  <option
-                                    key={areaInfo?.area_id}
-                                    value={JSON.stringify(areaInfo)}
-                                  >
-                                    {areaInfo?.area_name}{" "}
-                                  </option>
-                                ))}
-                              </>
-                            )}
-                          </select>
-                          {errors.area && (
-                            <p className="text-red-500 text-sm mt-0.5">
-                              {errors.area}
-                            </p>
-                          )}
-                        </div>
-                        <div className="w-full lg:w-[49%] mt-5 lg:mt-0">
-                          <input
-                            type="text"
-                            name="streetAddress"
-                            value={formData.streetAddress}
-                            onChange={handleChange}
-                            className={`w-full h-12 px-3 border mt-2 ${
-                              errors.streetAddress
-                                ? "border-red-500"
-                                : "border-border"
-                            }`}
-                            placeholder="ঠিকানা *"
-                          />
-                          {errors.streetAddress && (
-                            <p className="text-red-500 text-sm mt-0.5">
-                              {errors.streetAddress}
-                            </p>
-                          )}
-                        </div>
-                      </div> */}
                       <div className="w-full  lg:mt-0 flex items-center">
                         <FaMapMarkerAlt className="w-16 h-10 bg-gray-200 p-2 rounded-l" />
                         <input
@@ -702,12 +578,12 @@ const CheckoutForm = () => {
                 </div>
               </div>
               <div className="col-span-12 order-1 lg:order-2 mt-5 lg:mt-0 lg:col-span-4">
-                <div className="pt-3 bg-white shadow-md border border-texthead rounded">
+                <div className=" bg-white shadow-md border border-texthead rounded">
                   <div className=" border-b border-b-border">
-                    <h2 className="px-6  text-texthead text-lg font-medium uppercase">
+                    <h2 className="p-5 text-white font-bold uppercase bg-black text-center">
                       আপনার অর্ডার ওভারভিউ
                     </h2>
-                    <ul className="">
+                    <ul className="pt-2">
                       {cartItems?.map((item) => (
                         <li
                           key={item?._id}
@@ -825,7 +701,7 @@ const CheckoutForm = () => {
                   </div>
 
                   <div className="py-3 border-b border-b-border">
-                    <h2 className="px-6 uppercase text-texthead text-lg font-medium">
+                    <h2 className="px-6 uppercase text-texthead font-medium">
                       ডেলিভারি চার্জ
                     </h2>
                     <div className="mt-3 px-6 text-sm flex justify-between items-center">
@@ -841,7 +717,7 @@ const CheckoutForm = () => {
                           required
                         />
                         <div>
-                          <h3>ক্যাস অন ডেলিভারি</h3>
+                          <h3 className="text-sm">ক্যাস অন ডেলিভারি</h3>
                         </div>
                       </div>
                       <div className="flex items-start text-base font-normal gap-x-1">
@@ -862,7 +738,7 @@ const CheckoutForm = () => {
                   </div>
 
                   <div className="py-3 border-b border-b-border">
-                    <p className="px-6 text-sm font-normal">
+                    <p className="px-6 text-[12px] font-normal">
                       আপনার ব্যক্তিগত ডেটা আপনার অর্ডার প্রক্রিয়া করতে, এই
                       ওয়েবসাইট জুড়ে আপনার অভিজ্ঞতা সমর্থন করতে এবং আমাদের
                       বর্ণিত অন্যান্য উদ্দেশ্যে ব্যবহার করা হবে

@@ -89,16 +89,17 @@ const Brand = () => {
           className="py-14 lg:py-28 overflow-hidden bg-[#F6F7FB]"
         >
           <Containar>
-            <div className="px-2">
-              <p className="flex justify-center items-center gap-2 text-secendary text-sm">
-                <PiShootingStarFill className="bg-secendary font-bold text-2xl p-1 rounded-full text-white" />
+            <div className="border p-5">
+              <p className=" text-primary text-sm flex items-center gap-2">
+                <PiShootingStarFill className="bg-primary font-bold text-2xl p-1 rounded-full text-white" />
                 This Month
               </p>
-              <h3 className="text-[24px] mr-3 lg:text-2xl text-center text-texthead font-medium mt-1 uppercase">
-                Popular Brands
+              <h3 className="text-[16px] mr-3 lg:text-[18px] text-gray-800 font-medium mt-1 uppercase">
+                Search by Brand
               </h3>
             </div>
-            <motion.div className="mt-10 relative ">
+
+            <motion.div className="mt-10 relative">
               <Swiper
                 modules={[Navigation, Autoplay]}
                 slidesPerView={1}
@@ -121,19 +122,19 @@ const Brand = () => {
                     slidesPerView: 4,
                   },
                   1024: {
-                    slidesPerView: 5,
+                    slidesPerView: 6,
                   },
                   1280: {
                     slidesPerView: 6,
                   },
                 }}
-                className="mySwiper"
+                className="mySwiper mx-4"
               >
                 {data.map((item, index) => (
-                  <SwiperSlide key={index}>
-                    <div className="w-[200px] h-[160px] border-border border hover:border-texthead mx-14">
+                  <SwiperSlide key={index} className="mx-2">
+                    <div className="w-32 h-32 border-border border">
                       <Link
-                        className="flex justify-center object-cover w-full h-full"
+                        className="w-full h-full"
                         to={`/shop/brand/${item?._id}/${item?.title}`}
                       >
                         <img
@@ -146,13 +147,16 @@ const Brand = () => {
                   </SwiperSlide>
                 ))}
               </Swiper>
+
               <div
-                className={`rounded-full swiper-button-next7 absolute right-1 z-20  top-1/2 -translate-y-1/2 w-10 h-10 border bg-white hover:bg-texthead transition-all ease-linear hover:text-white cursor-pointer hover:border-texthead border-[#b6b5b2] flex justify-center items-center text-[#858380]`}
+                className={`swiper-button-next7 absolute right-1 z-20 -top-[85px] -translate-y-1/2 w-8 h-8 border bg-white hover:bg-primary transition-all 
+              ease-linear hover:text-white cursor-pointer hover:border-primary border-[#b6b5b2] flex justify-center items-center text-[#858380]`}
               >
                 <FaChevronRight className="text-xs" />
               </div>
               <div
-                className={`rounded-full swiper-button-prev7 absolute left-1 z-20  top-1/2 -translate-y-1/2 w-10 h-10 border bg-white hover:bg-texthead transition-all ease-linear hover:text-white cursor-pointer hover:border-texthead border-[#b6b5b2] flex justify-center items-center text-[#858380]`}
+                className={`swiper-button-prev7 absolute right-14 z-20 -top-[85px] -translate-y-1/2 w-8 h-8 border bg-white hover:bg-primary transition-all 
+              ease-linear hover:text-white cursor-pointer hover:border-primary border-[#b6b5b2] flex justify-center items-center text-[#858380]`}
               >
                 <FaChevronLeft className="text-xs" />
               </div>

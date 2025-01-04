@@ -46,20 +46,20 @@ const CartBox = () => {
               <h2 className="text-xl text-center font-medium text-texthead uppercase">
                 Your Cart: (<span>{totalItems}</span>) items
               </h2>
-              <div className="mt-10 grid grid-cols-12 sm:gap-x-8">
+              <div className="mt-10 grid grid-cols-12 sm:gap-x-8 border p-10">
                 <div className="col-span-12 lg:col-span-9">
                   <ul className="flex items-center px-8 h-20 bg-white border-b-2 border-b-border shadow-sm">
                     <li className="uppercase w-[4%] text-base font-medium"></li>
-                    <li className="uppercase w-[39%] text-base font-medium">
+                    <li className="uppercase w-[39%] text-sm font-medium">
                       Product
                     </li>
-                    <li className="uppercase w-[21%] text-base font-medium">
+                    <li className="uppercase w-[21%] text-sm font-medium">
                       Price
                     </li>
-                    <li className="uppercase w-[25%] text-base font-medium">
+                    <li className="uppercase w-[25%] text-sm font-medium">
                       Quantity
                     </li>
-                    <li className="uppercase w-[10%] text-base font-medium">
+                    <li className="uppercase w-[10%] text-sm font-medium">
                       Subtotal
                     </li>
                   </ul>

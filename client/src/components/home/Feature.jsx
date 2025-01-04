@@ -33,14 +33,6 @@ const Feature = () => {
     fetchCategories();
   }, []);
 
-  // if (loading) {
-  //   return (
-  //     <section className="pt-14 lg:pt-28 font-inter px-5 2xl:px-0 text-center">
-  //       <p className="text-lg text-gray-500">Loading categories...</p>
-  //     </section>
-  //   );
-  // }
-
   if (error) {
     return (
       <section className="pt-14 lg:pt-28 font-inter px-5 2xl:px-0 text-center">
@@ -59,9 +51,9 @@ const Feature = () => {
 
   return (
     <section className="pt-14 lg:pt-28 font-inter px-5 2xl:px-0">
-      <Containar>
-        <div className="px-2">
-          <h3 className="lg:text-2xl text-[24px] xl:text-[24px] uppercase font-bold text-texthead mt-1">
+      <Containar className="">
+        <div className="px-2 border">
+          <h3 className="lg:text-2xl text-[16px] xl:text-[18px] uppercase font-semibold text-gray-600 mt-1">
             All Categories
           </h3>
         </div>
@@ -88,21 +80,21 @@ const Feature = () => {
           >
             {categories?.map((item, index) => (
               <SwiperSlide key={index}>
-                <div className="shadow bg-[#f6f6f6] mx-3 hover:bg-secendary group duration-200">
+                <div className="group duration-200">
                   <Link
                     to={`/shop/category/${item?._id}/${encodeURIComponent(
                       item?.title.replace(/\s+/g, "")
                     )}`}
                     className="w-[100%]"
                   >
-                    <div className="flex items-center justify-center p-2">
+                    <div className="flex items-center justify-center p-2 border mx-5">
                       <img
                         src={item.photos}
                         alt={item.name}
-                        className="w-24 xl:w-28"
+                        className="w-24 xl:w-28 group-hover:scale-105 duration-300"
                       />
                     </div>
-                    <h2 className="text-center text-sm font-medium mt-5 pb-2 group-hover:text-white px-3">
+                    <h2 className="text-center text-sm font-medium mt-3 pb-2  px-3 group-hover:text-primary duration-200">
                       <span
                         onClick={() =>
                           navigate(
@@ -122,13 +114,13 @@ const Feature = () => {
           </Swiper>
 
           <div
-            className={`rounded-full swiper-button-next7 absolute right-1 z-20 -top-16 -translate-y-1/2 w-10 h-10 border bg-white hover:bg-primary transition-all 
+            className={`swiper-button-next7 absolute right-1 z-20 -top-[59px] -translate-y-1/2 w-8 h-8 border bg-white hover:bg-primary transition-all 
               ease-linear hover:text-white cursor-pointer hover:border-primary border-[#b6b5b2] flex justify-center items-center text-[#858380]`}
           >
             <FaChevronRight className="text-xs" />
           </div>
           <div
-            className={`rounded-full swiper-button-prev7 absolute right-14 z-20 -top-16 -translate-y-1/2 w-10 h-10 border bg-white hover:bg-primary transition-all 
+            className={`swiper-button-prev7 absolute right-14 z-20 -top-[59px] -translate-y-1/2 w-8 h-8 border bg-white hover:bg-primary transition-all 
               ease-linear hover:text-white cursor-pointer hover:border-primary border-[#b6b5b2] flex justify-center items-center text-[#858380]`}
           >
             <FaChevronLeft className="text-xs" />

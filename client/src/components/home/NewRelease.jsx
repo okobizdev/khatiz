@@ -123,11 +123,11 @@ const NewRelease = () => {
             <div className="bg-white py-5">
               <div className="flex flex-wrap justify-between items-center border-b pb-3 relative">
                 <div className="px-2">
-                  <p className="flex items-center gap-2 text-secendary text-sm">
-                    <FaLuggageCart className="bg-secendary font-bold text-2xl p-1 rounded-full text-white" />
+                  <p className="flex items-center gap-2 text-primary text-sm">
+                    <FaLuggageCart className="bg-primary font-bold text-2xl p-1 rounded-full text-white" />
                     This Month
                   </p>
-                  <h3 className="text-[24px] mr-3 lg:text-2xl text-texthead font-bold mt-1 uppercase">
+                  <h3 className="text-[18px] mr-3 lg:text-[18px] text-texthead font-bold mt-1 uppercase">
                     New Releases
                   </h3>
                 </div>
@@ -147,54 +147,16 @@ const NewRelease = () => {
                     </li>
                   ))}
                 </ul>
-                {/* <ul className="flex gap-x-5 lg:gap-x-10 mt-2">
-                  {category?.slice(0, 3).map((item) => (
-                    <li
-                      key={item._id}
-                      onClick={() => handleSelect(item._id)}
-                      className={`${
-                        selectedCategory === item._id
-                          ? 'text-base font-medium text-texthead relative before:content-[""] before:absolute before:-bottom-3 before:left-0 before:w-full before:h-[1px] before:bg-secendary cursor-pointer'
-                          : 'text-base font-medium text-paracolor relative before:content-[""] before:absolute before:-bottom-3 before:right-0 before:w-0 before:h-[1px] before:bg-texthead cursor-pointer hover:before:left-0 hover:before:w-full before:transition-all before:ease-linear before:duration-200 hover:text-secendary transition-all ease-linear duration-200'
-                      }`}
-                    >
-                      {item.title}
-                    </li>
-                  ))}
-
-                  {category?.length > 3 && (
-                    <li
-                      onClick={() => setShowAllCategories(!showAllCategories)}
-                      className="text-base font-medium text-secendary cursor-pointer hover:underline"
-                    >
-                      {showAllCategories ? "Show Less" : "more categories"}
-                    </li>
-                  )}
-                </ul> */}
-
-                {/* {showAllCategories && (
-                  <ul className="mt-2 absolute top-16 right-0 lg:right-0 shadow w-[60%] lg:w-[20%] h-[250px] z-50 bg-gray-200">
-                    {category?.slice(3).map((item) => (
-                      <li
-                        key={item._id}
-                        onClick={() => handleSelect(item._id)}
-                        className={`text-base font-medium duration-200 border hover:bg-secendary hover:text-white text-primary cursor-pointer text-right py-2 px-10`}
-                      >
-                        {item.title}
-                      </li>
-                    ))}
-                  </ul>
-                )} */}
               </div>
 
-              <div className="flex gap-5 mt-10 w-full">
-                <div className="w-[30%] hidden lg:block">
+              <div className="my-5 w-full">
+                <div >
                   {banners && (
                     <div className="border border-border">
-                      <div className="sticky top-5">
+                      <div className="">
                         <Link to="/shop">
                           <img
-                            className="w-full h-[800px] object-fit"
+                            className="w-full h-[200px]"
                             src={banners.photo}
                             alt="New Release"
                           />
@@ -204,7 +166,7 @@ const NewRelease = () => {
                   )}
                 </div>
 
-                <div className="grid grid-cols-2 md:grid-cols-3 gap-2">
+                <div className="grid grid-cols-2 md:grid-cols-3 xl:grid-cols-5 gap-x-2 gap-y-5 mt-5">
                   {currentList.slice(0, productsToShow)?.map((item) => (
                     <NewProductItem
                       key={item?._id}
@@ -233,7 +195,7 @@ const NewRelease = () => {
                   <Link to="/shop">
                     <button
                       onClick={handleViewMore}
-                      className="px-4 py-2 text-white bg-secendary rounded hover:bg-opacity-50"
+                      className="mt-12 px-6 text-sm py-2 hover:opacity-60 cursor-pointer font-medium  bg-gray-900 text-white transition-all ease-linear duration-200"
                     >
                       Show All
                     </button>

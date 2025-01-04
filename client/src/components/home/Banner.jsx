@@ -55,7 +55,7 @@ const Banner = () => {
       transition={{ duration: 0.5 }}
       className="font-inter block"
     >
-      <div className="">
+      <div className="max-w-screen-xl mx-auto mt-5">
         <section className="relative banner-part">
           <Swiper
             modules={[Navigation, Pagination, Autoplay]}

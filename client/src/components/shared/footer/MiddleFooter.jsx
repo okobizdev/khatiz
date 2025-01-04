@@ -42,7 +42,7 @@ const MiddleFooter = () => {
   }, []);
 
   return (
-    <div className="bg-primary px-10">
+    <div className="bg-gray-700 px-10">
       <Containar>
         <div className="w-full flex justify-between flex-wrap py-10 gap-10 md:gap-0">
           <div className="w-full md:w-1/3">
@@ -90,15 +90,15 @@ const MiddleFooter = () => {
               <div className="mt-4">
                 <p className="text-white">Address</p>
                 <p className="text-gray-100">
-                  136/3 mazar co-paretive market, mirpur-1,Dhaka-1216
+                  Rampur, Po: Rampur Bazar Thana: Kalihati District: Tangail.
                 </p>
-                <p className="text-white">Phone</p>
-                <a className="text-white" href="tel:+01954218918">
-                  01954218918
+
+                <a className="text-white" href="tel:+8801711142955">
+                  <strong>Phone</strong> 01711142955
                 </a>
-                <p className="text-white">Email</p>
-                <a className="text-white" href="mailto:tech10mirpur@gmail.com">
-                  tech10mirpur@gmail.com
+                <br />
+                <a className="text-white" href="mailto:imdmonirul115@gmail.com">
+                  <strong>Email</strong> imdmonirul115@gmail.com
                 </a>
               </div>
             </div>

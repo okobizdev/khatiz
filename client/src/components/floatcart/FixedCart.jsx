@@ -88,7 +88,7 @@ const FixedCart = () => {
       onTouchStart={(e) => handleDragStart(e.touches[0])}
       onTouchMove={(e) => handleDragMove(e.touches[0])}
       onTouchEnd={handleDragEnd}
-      className="fixed font-inter cursor-pointer bg-bestdealbg border z-[100000] border-secendary rounded-md right-6 top-[50%] text-texthead -translate-y-1/2  shadow-lg"
+      className="fixed font-inter cursor-pointer bg-bestdealbg border z-[100000] right-6 top-[50%] text-texthead -translate-y-1/2  shadow-lg"
       style={{
         touchAction: "none", // Disable default touch gestures for smoother dragging
         height: "95px", // Fixed height
@@ -105,7 +105,7 @@ const FixedCart = () => {
         <h4 className="text-sm font-inter text-center">{totalItems}</h4>
         <h4 className="text-xs font-inter text-center uppercase">items</h4>
       </Link>
-      <h4 className="flex items-center rounded-b-md mt-0.5 w-full text-white gap-x-0.5 justify-center px-4 py-0.5 bg-secendary">
+      <h4 className="flex items-center rounded-b-md mt-0.5 w-full text-white gap-x-0.5 justify-center px-4 py-0.5 bg-primary">
         ৳ <span className="text-xs ml-1">{totalPrice.toFixed(0)}</span>
       </h4>
     </div>

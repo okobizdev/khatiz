@@ -125,79 +125,6 @@ const NewProductItem = ({
       setLoading(false);
     }
   };
-  // console.log("options..................outer", options);
-  // console.log("product", product);
-  // const handleAddToCart = () => {
-  //   const selectedOption = options.find((option) => option.size === "");
-
-  //   console.log("options..................", options);
-  //   console.log("options[0]..................", options[0]);
-  //   console.log("options[0]?.price..................", options[0]?.price);
-  //   // console.log(selectedOption, "sele..................");
-
-  //   // console.log(selectedOption, "..........asdijuafoidjp");
-  //   // console.log("product", product);
-  //   if (!selectedOption) {
-  //     // console.log(selectedOption, "Options.......Options.........");
-  //     const item = {
-  //       ...product?.product,
-  //       id: product?.product?._id,
-  //       slug: product?.product?.slug,
-  //       quantity: 1,
-  //       photos: product?.product?.photos,
-  //       name: product?.product?.name,
-  //       colorOptionId: selectedOption?._id,
-  //       _id: product?._id,
-  //       selectedOption: {
-  //         _id: options[0]?._id,
-  //         sku: options[0]?.sku,
-  //         size: options[0]?.size,
-  //         price: options[0]?.price,
-  //         salePrice: options[0]?.salePrice,
-  //         stock: options[0]?.stock,
-  //         discountType: options[0]?.discountType,
-  //         discountValue: options[0]?.discountValue,
-  //         visitCount: options[0]?.visitCount,
-  //         saleNumber: options[0]?.saleNumber,
-  //         freeShipping: options[0]?.freeShipping,
-  //       },
-  //       selectedColor: options[0]?.variant,
-  //     };
-
-  //     console.log(item, ".........Itemsok................ridu");
-  //     dispatch(addToCart(item));
-  //     return;
-  //   }
-
-  //   const item = {
-  //     ...product?.product,
-  //     id: product?.product?._id,
-  //     slug: product?.product?.slug,
-  //     quantity: 1,
-  //     photos: product?.product?.photos,
-  //     name: product?.product?.name,
-  //     colorOptionId: selectedOption?._id,
-  //     _id: product?._id,
-  //     selectedOption: {
-  //       _id: selectedOption?._id,
-  //       sku: selectedOption?.sku,
-  //       size: selectedOption?.size,
-  //       price: selectedOption?.price,
-  //       salePrice: selectedOption?.salePrice,
-  //       stock: selectedOption?.stock,
-  //       discountType: selectedOption?.discountType,
-  //       discountValue: selectedOption?.discountValue,
-  //       visitCount: selectedOption?.visitCount,
-  //       saleNumber: selectedOption?.saleNumber,
-  //       freeShipping: selectedOption?.freeShipping,
-  //     },
-  //     selectedColor: selectedOption?.variant,
-  //   };
-
-  //   console.log("Product Item", item);
-  //   dispatch(addToCart(item));
-  //   setShowModal(false);
-  // };
 
   const handleAddToCart = (currentOptions = options) => {
     // const selectedOption = currentOptions.find((option) => option.size === "");
@@ -283,7 +210,6 @@ const NewProductItem = ({
               )}
               {freeShipping && (
                 <div className="absolute left-0 top-4 py-1 px-2 bg-[#10B1DF] text-sm text-white gap-x-0.5">
-                  {/* <img src={freeshippingImg} alt="" className="w-20" /> */}
                   Free Shipping
                 </div>
               )}
@@ -302,16 +228,6 @@ const NewProductItem = ({
         )}
 
         <div className="lg:px-4 pb-4 text-center">
-          {/* <h3>
-            <Link
-              to={`/shop/brand/${brandId}/${encodeURIComponent(
-                (brandName || "").replace(/\s+/g, "")
-              )}`}
-              className="uppercase block text-xs text-customRed my-2 "
-            >
-              {subtitle}
-            </Link>
-          </h3> */}
           <h2 className="font-semibold h-8 ">
             <Link
               to={`/productdetail/${slg}/${id}`}
@@ -356,11 +272,10 @@ const NewProductItem = ({
         >
           {stock > 0 && (
             <button
-           
               onClick={
                 stock > 0 ? () => handleFetchOptionDataCart(product) : null
               }
-              className="border-secendary border hover:bg-secendary duration-200 hover:text-white text-secendary text-xs font-semibold px-2 w-full text-center py-2"
+              className="border-primary border hover:bg-primary duration-200 hover:text-white text-gray-900 text-xs font-semibold px-2 w-full text-center py-2"
             >
               Add to Cart
             </button>
@@ -381,7 +296,7 @@ const NewProductItem = ({
               }}
               disabled={stock <= 0}
               onClick={stock > 0 ? () => handleFetchOptionData(product) : null}
-              className=" bg-secendary text-white hover:bg-primary duration-200  text-xs font-semibold px-2 w-full text-center py-2"
+              className=" bg-primary text-white hover:bg-secendary duration-200  text-xs font-semibold px-2 w-full text-center py-2"
             >
               Order Now
             </button>
@@ -516,78 +431,6 @@ const NewProductItem = ({
             </div>
           </div>
         )}
-        {/* <div className="flex justify-around border-t border-gray-200 relative">
-          <div
-            onClick={stock > 0 ? () => handleFetchOptionData(product) : null}
-            className={`relative group duration-200 ${
-              stock > 0
-                ? "cursor-pointer hover:bg-customRed text-gray-500 hover:text-white"
-                : "cursor-not-allowed text-gray-400"
-            } w-1/2 flex justify-center py-3`}
-          >
-            <button
-              className="flex items-center justify-center"
-              disabled={stock <= 0}
-            >
-              <FaHeart className="text-lg" />
-            </button>
-            {stock > 0 && (
-              <span className="absolute bottom-12 left-1/2 transform -translate-x-1/2 opacity-0 group-hover:opacity-100 bg-black text-white text-xs font-semibold px-2 w-[90px] text-center py-2 rounded">
-                Buy Now
-                <span className="absolute left-1/2 transform -translate-x-1/2 -bottom-2 w-2 h-2 bg-black rotate-45"></span>
-              </span>
-            )}
-          </div>
-
-          {stock > 0 ? (
-            <Link
-              to={`/productdetail/${slg}/${id}`}
-              className="border-r border-l relative group duration-200 cursor-pointer hover:bg-customRed text-gray-500 hover:text-white w-1/2 flex justify-center py-3"
-            >
-              <button className="flex items-center justify-center">
-                <FaEye className="text-lg" />
-              </button>
-              <span className="absolute bottom-12 left-1/2 transform -translate-x-1/2 opacity-0 group-hover:opacity-100 bg-black text-white text-xs font-semibold px-2 w-[90px] text-center py-2 rounded">
-                View Details
-                <span className="absolute left-1/2 transform -translate-x-1/2 -bottom-2 w-2 h-2 bg-black rotate-45"></span>
-              </span>
-            </Link>
-          ) : (
-            <div className="border-r border-l relative group duration-200 cursor-not-allowed text-gray-400 w-1/2 flex justify-center py-3">
-              <button className="flex items-center justify-center" disabled>
-                <FaEye className="text-lg" />
-              </button>
-              <span className="absolute bottom-12 left-1/2 transform -translate-x-1/2 opacity-0 bg-black text-white text-xs font-semibold px-2 w-[90px] text-center py-2 rounded">
-                View Details
-                <span className="absolute left-1/2 transform -translate-x-1/2 -bottom-2 w-2 h-2 bg-black rotate-45"></span>
-              </span>
-            </div>
-          )}
-
-          <div
-            onClick={
-              stock > 0 ? () => handleFetchOptionDataCart(product) : null
-            }
-            className={`relative group duration-200 ${
-              stock > 0
-                ? "cursor-pointer hover:bg-customRed text-gray-500 hover:text-white"
-                : "cursor-not-allowed text-gray-400"
-            } w-1/2 flex justify-center py-3`}
-          >
-            <button
-              className="flex items-center justify-center"
-              disabled={stock <= 0}
-            >
-              <FaShoppingCart className="text-lg group-hover:scale-125 duration-200" />
-            </button>
-            {stock > 0 && (
-              <span className="absolute bottom-12 left-1/2 transform -translate-x-1/2 opacity-0 group-hover:opacity-100 bg-black text-white text-xs font-semibold px-2 w-[90px] text-center py-2 rounded">
-                Add to Cart
-                <span className="absolute left-1/2 transform -translate-x-1/2 -bottom-2 w-2 h-2 bg-black rotate-45"></span>
-              </span>
-            )}
-          </div>
-        </div> */}
       </motion.div>
     </>
   );

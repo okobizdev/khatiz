@@ -63,38 +63,6 @@ const ProductItem = ({
     };
   }, [modalRef]);
 
-  // const handleFetchOptionData = async (item) => {
-  //   // console.log(item);
-  //   setLoading(true);
-  //   setError(null);
-  //   try {
-  //     const response = await axios.get(
-  //       `${baseApi}/product/${item?._id}/options`
-  //     );
-
-  //     // console.log("stock..........", response.data.data?.options[0]);
-  //     // console.log(response.data.data?.options[0].size, "ok...........");
-
-  //     const isEmpty = response.data.data?.options[0].size === "" ? true : false;
-  //     // console.log(isEmpty, "ok...........");
-
-  //     // console.log(response.data.data?.options[0].size, "ok...........");
-
-  //     if (isEmpty) {
-  //       setOptions(response.data.data?.options);
-  //       handleAddToCart();
-  //       return;
-  //     } else {
-  //       setOptions(response.data.data?.options);
-  //       setShowModal(true);
-  //     }
-  //     // console.log(item, ".................");
-  //   } catch (err) {
-  //     setError("Failed to fetch options. Please try again.");
-  //   } finally {
-  //     setLoading(false);
-  //   }
-  // };
   const handleFetchOptionData = async (item) => {
     setLoading(true);
     setError(null);
@@ -125,43 +93,7 @@ const ProductItem = ({
     }
   };
 
-  //   const handleFetchOptionDataCart = async (item) => {
-  //   console.log("call Add to card --")
-  //   // console.log(item);
-  //   setLoading(true);
-  //   setError(null);
-  //   try {
-  //     const response = await axios.get(
-  //       `${baseApi}/product/${item?._id}/options`
-  //     );
-
-  //     const isEmpty = response.data.data?.options[0].size === "" ? true : false;
-
-  //     if (isEmpty) {
-  //       setOptions(response.data.data?.options);
-  //       handleAddToCart();
-  //       return;
-  //     } else {
-  //           console.log(
-  //             "call Add to card -- response.data.data?.options",
-  //             response.data.data?.options
-  //           );
-  //       setOptions(response.data.data?.options);
-  //       console.log(
-  //         "call Add to card -- options",
-  //         options
-  //       );
-  //       setShowModal(true);
-  //     }
-
-  //     // setOptions(response.data.data?.options);
-  //     // setShowModalCart(true);
-  //   } catch (err) {
-  //     setError("Failed to fetch options. Please try again.");
-  //   } finally {
-  //     setLoading(false);
-  //   }
-  // };
+ 
   const handleFetchOptionDataCart = async (item) => {
     setLoading(true);
     setError(null);
@@ -350,7 +282,7 @@ const ProductItem = ({
               onClick={
                 totalStock > 0 ? () => handleFetchOptionDataCart(product) : null
               }
-              className="border-secendary border hover:bg-secendary duration-200 hover:text-white text-secendary text-xs font-semibold px-2 w-full text-center py-2"
+              className="border-primary border hover:bg-primary duration-200 hover:text-white text-gray-900 text-xs font-semibold px-2 w-full text-center py-2"
             >
               Add to Cart
             </button>
@@ -373,7 +305,7 @@ const ProductItem = ({
               onClick={
                 totalStock > 0 ? () => handleFetchOptionData(product) : null
               }
-              className=" bg-secendary text-white hover:bg-primary duration-200  text-xs font-semibold px-2 w-full text-center py-2"
+              className=" bg-primary text-white hover:bg-secendary duration-200  text-xs font-semibold px-2 w-full text-center py-2"
             >
               Order Now
             </button>
@@ -421,7 +353,7 @@ const ProductItem = ({
                   Cancel
                 </button>
                 <button
-                  className={`px-2 text-sm py-0.5 bg-[#F59120] text-white rounded flex items-center ${
+                  className={`px-2 text-sm py-0.5 bg-primary text-white rounded flex items-center ${
                     !selectedSize ? "opacity-50 cursor-not-allowed" : ""
                   }`}
                   onClick={() => {
@@ -486,7 +418,7 @@ const ProductItem = ({
                   Cancel
                 </button>
                 <button
-                  className={`px-2 text-sm py-0.5 bg-[#F59120] text-white rounded flex items-center ${
+                  className={`px-2 text-sm py-0.5 bg-primary text-white rounded flex items-center ${
                     !selectedSize ? "opacity-50 cursor-not-allowed" : ""
                   }`}
                   onClick={() => {

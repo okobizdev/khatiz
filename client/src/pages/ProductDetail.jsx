@@ -603,7 +603,7 @@ const ProductDetail = () => {
                   <div className="mt-6 flex gap-4">
                     <button
                       onClick={() => handleAddToCart(data)}
-                      className="px-4 py-2 rounded flex items-center gap-2 bg-primary hover:bg-opacity-80 duration-200 text-white"
+                      className="px-4 py-2 rounded flex items-center gap-2 border border-primary hover:bg-opacity-80 duration-200"
                     >
                       <RiShoppingBag2Fill /> কার্টে যোগ করুন
                     </button>
@@ -616,16 +616,14 @@ const ProductDetail = () => {
                       style={{
                         animation: "zoom 1s ease-in-out infinite",
                       }}
-                      className=" bg-secendary text-white px-4 py-2 rounded flex items-center gap-2 hover:bg-opacity-70 duration-200"
+                      className=" bg-primary text-white px-4 py-2 rounded flex items-center gap-2 hover:bg-opacity-70 duration-200"
                     >
                       <IoCartOutline /> অর্ডার করুন
                     </button>
                   </div>
 
                   <div className="mt-20 flex gap-4 items-center">
-                    <p className="text-gray-400 mr-2 text-sm w-[20%]">
-                      Social Media:
-                    </p>
+                    <p className="mr-2 text-sm ">Share</p>
                     {socialList.map((item, index) => {
                       let Icon = item.logo;
                       const bgColor =

@@ -77,10 +77,10 @@ const SaleFeature = () => {
         <Reveal>
           <div className="pt-14 lg:pt-20 font-inter">
             <Containar>
-              <h2 className="text-center text-[24px] lg:text-2xl text-texthead font-bold uppercase">
+              <h2 className="text-center text-[16px] lg:text-[18px] text-gray-800 font-semibold uppercase">
                 Featured Products
               </h2>
-              <div className="mt-6 w-full flex justify-center">
+              <div className="mt-6 w-full flex justify-center border p-5">
                 <ul className="flex gap-x-10 lg:gap-x-20">
                   {select.map((item, index) => (
                     <motion.li
@@ -88,8 +88,8 @@ const SaleFeature = () => {
                       onClick={() => handleSelect(item?.name)}
                       className={`${
                         item.active
-                          ? 'text-base font-medium text-texthead relative before:content-[""] before:absolute before:-bottom-3.5 before:left-0 before:w-full before:h-[1px] before:bg-texthead cursor-pointer '
-                          : 'text-base text-paracolor font-medium hover:text-texthead cursor-pointer relative before:content-[""] before:absolute before:-bottom-3.5 before:right-0 before:w-0 hover:before:left-0 transition-all before:transition-all  before:ease-linear before:duration-200  hover:before:w-full before:h-[1px] before:bg-texthead'
+                          ? "bg-primary text-white px-3 py-1 cursor-pointer uppercase text-sm"
+                          : "bg-white px-3 py-1 cursor-pointer text-sm"
                       }`}
                     >
                       {item?.name}
@@ -121,13 +121,14 @@ const SaleFeature = () => {
                   />
                 ))}
               </div>
+
               <div className="flex justify-center">
-                <Link
+                <p
                   to={"/shop"}
-                  className="mt-12 px-10 py-2 cursor-pointer font-medium text-base rounded-md bg-secendary text-white transition-all ease-linear duration-200"
+                  className="mt-12 px-6 text-sm py-2 hover:opacity-60 cursor-pointer font-medium  bg-gray-900 text-white transition-all ease-linear duration-200"
                 >
                   Show All
-                </Link>
+                </p>
               </div>
             </Containar>
           </div>

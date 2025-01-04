@@ -38,9 +38,9 @@ const Featuresupdate = () => {
           <motion.div
             whileHover={{ scale: 1.05 }}
             key={index}
-            className="py-3 bg-white border border-gray-200 rounded-lg flex flex-col items-center hover:shadow-md duration-200"
+            className="flex p-5 items-center gap-5 bg-white border border-gray-200 rounded-lg hover:shadow-md duration-200"
           >
-            <img src={feature.imgSrc} alt={feature.title} className="mb w-12" />
+            <img src={feature.imgSrc} alt={feature.title} className="w-12" />
             <h3 className="text-center text-sm lg:text-base">
               {feature.title}
             </h3>

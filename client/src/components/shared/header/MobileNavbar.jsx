@@ -152,31 +152,23 @@ const MobileNavbar = () => {
         className="bla bla bla"
       >
         <div className="font-inter h-screen overflow-scroll">
-          <div className="py-4 px-7 flex justify-between items-center bg-[#FF8650]">
+          <div className="py-4 px-7 flex justify-between items-center shadow">
             <Link className="flex items-baseline" to="/">
               <div className="flex gap-2 items-center">
                 <img className="w-20" src={logo} />
               </div>
             </Link>
             <div onClick={() => toggleDrawer()}>
-              <MdOutlineClose className="text-xl text-white cursor-pointer " />
+              <MdOutlineClose className="text-xl text-red-500 cursor-pointer " />
             </div>
           </div>
-          {/* <Link className="flex items-baseline" to={"/"}>
-              <div className="mb-2 w-10 xl:w-40 ">
-                <img className="w-full" src={logo} />
-              </div>
-            </Link>
-            <div onClick={() => toggleDrawer()}>
-              <MdOutlineClose className="text-xl  cursor-pointer mt-2" />
-            </div> */}
 
           <div className="px-7">
             <MobileSearch toggleDrawer={toggleDrawer} />
           </div>
           <div className="border-t  border-t-border py-7 block sm:hidden">
             <h2 className="text-lg font-medium   flex items-center justify-between  pb-5 px-7">
-              Menufds
+              Menu
               <MdOutlineClose
                 onClick={() => toggleDrawer()}
                 className="text-xl cursor-pointer"
@@ -192,7 +184,7 @@ const MobileNavbar = () => {
                   >
                     {item?.name}
                   </Link>{" "}
-                </li> // Adjust based on the structure of the category data
+                </li>
               ))}
             </ul>
           </div>

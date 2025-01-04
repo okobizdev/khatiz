@@ -38,7 +38,7 @@ const LatestSale = lazy(() => import("./components/shop/LatestSale"));
 const OfferSale = lazy(() => import("./components/shop/OfferSale"));
 
 // const baseApi = "http://localhost:8000/api/v1";
-const baseApi = "https://myserver.tech10bd.com/api/v1";
+const baseApi = "https://servermain.nexlinbd.com/api/v1";
 
 
 
@@ -51,14 +51,14 @@ const router = createBrowserRouter(
         element={
           <Suspense fallback={<div></div>}>
             <Helmet>
-              <title>Tech10</title>
+              <title>Khatiz Mart</title>
               <meta
-                name="Tech10"
-                content="Explore a wide range of the latest gadgets and electronics at Tech10. From cutting-edge smartphones to high-performance laptops and accessories, we bring technology to your fingertips at unbeatable prices!"
+                name="Khatiz Mart"
+                content="Explore a wide range of the latest gadgets and electronics at Khatiz Mart. From cutting-edge smartphones to high-performance laptops and accessories, we bring technology to your fingertips at unbeatable prices!"
               />
               <meta
                 name="keywords"
-                content="Tech10, Tech10bd, Bd Tech10, Gadgets in Bangladesh, Online electronics shopping, Latest gadgets, Affordable tech products, Smartphones Bangladesh, Laptops online, High-performance gadgets, Tech accessories, Home delivery gadgets, Exclusive gadget deals, Smart devices, Innovative electronics, Tech essentials, Bangladeshi online store, Electronics shopping Bangladesh"
+                content="Khatiz Mart, Khatiz Martbd, Bd Khatiz Mart, Gadgets in Bangladesh, Online electronics shopping, Latest gadgets, Affordable tech products, Smartphones Bangladesh, Laptops online, High-performance gadgets, Tech accessories, Home delivery gadgets, Exclusive gadget deals, Smart devices, Innovative electronics, Tech essentials, Bangladeshi online store, Electronics shopping Bangladesh"
               />
               <link rel="canonical" href="/" />
             </Helmet>
@@ -79,14 +79,14 @@ const router = createBrowserRouter(
           element={
             <Suspense fallback={<div></div>}>
               <Helmet>
-                <title>Shop Page - Tech10</title>
+                <title>Shop Page - Khatiz Mart</title>
                 <meta
                   name="description"
-                  content="Discover the latest gadgets and electronics at Tech10! From innovative gadgets, accessories, and unbeatable prices, explore a world of technology tailored to your needs. order now!"
+                  content="Discover the latest gadgets and electronics at Khatiz Mart! From innovative gadgets, accessories, and unbeatable prices, explore a world of technology tailored to your needs. order now!"
                 />
                 <meta
                   name="keywords"
-                  content="Tech10, Tech10bd, Bd Tech10, Gadgets in Bangladesh, Online electronics shopping, Latest gadgets, Affordable tech products, Smartphones Bangladesh, Laptops online, High-performance gadgets, Tech accessories, Home delivery gadgets, Exclusive gadget deals, Smart devices, Innovative electronics, Tech essentials, Bangladeshi online store, Electronics shopping Bangladesh"
+                  content="Khatiz Mart, Khatiz Martbd, Bd Khatiz Mart, Gadgets in Bangladesh, Online electronics shopping, Latest gadgets, Affordable tech products, Smartphones Bangladesh, Laptops online, High-performance gadgets, Tech accessories, Home delivery gadgets, Exclusive gadget deals, Smart devices, Innovative electronics, Tech essentials, Bangladeshi online store, Electronics shopping Bangladesh"
                 />
                 <link rel="canonical" href="/shop" />
               </Helmet>
@@ -99,14 +99,14 @@ const router = createBrowserRouter(
           element={
             <Suspense fallback={<div></div>}>
               <Helmet>
-                <title>Mega Sale - Tech10</title>
+                <title>Mega Sale - Khatiz Mart</title>
                 <meta
                   name="description"
-                  content="Don't miss Tech10's Mega Sale! Enjoy massive discounts on top gadgets, electronics, smartphones, and accessories. Shop now for the best deals!"
+                  content="Don't miss Khatiz Mart's Mega Sale! Enjoy massive discounts on top gadgets, electronics, smartphones, and accessories. Shop now for the best deals!"
                 />
                 <meta
                   name="keywords"
-                  content="Tech10, Mega Sale, Electronics Sale, Gadgets, Smartphones, Discounted Tech, Online Shopping, Best Deals, Limited Time Offers"
+                  content="Khatiz Mart, Mega Sale, Electronics Sale, Gadgets, Smartphones, Discounted Tech, Online Shopping, Best Deals, Limited Time Offers"
                 />
                 <link rel="canonical" href="/mega-sale" />
               </Helmet>
@@ -127,14 +127,14 @@ const router = createBrowserRouter(
           element={
             <Suspense fallback={<div></div>}>
               <Helmet>
-                <title>Exclusive Offer Sale - Tech10</title>
+                <title>Exclusive Offer Sale - Khatiz Mart</title>
                 <meta
                   name="description"
-                  content="Don't miss out on our exclusive offer sale at Tech10! Get the best deals on gadgets, electronics, and accessories at unbeatable prices."
+                  content="Don't miss out on our exclusive offer sale at Khatiz Mart! Get the best deals on gadgets, electronics, and accessories at unbeatable prices."
                 />
                 <meta
                   name="keywords"
-                  content="Tech10, Offer Sale, Electronics, Gadgets, Discounts, Special Offers, Limited Time Sale, Online Shopping, Best Deals"
+                  content="Khatiz Mart, Offer Sale, Electronics, Gadgets, Discounts, Special Offers, Limited Time Sale, Online Shopping, Best Deals"
                 />
                 <link rel="canonical" href="/offer-sale" />
               </Helmet>
@@ -172,14 +172,14 @@ const router = createBrowserRouter(
         element={
           <Suspense fallback={<div></div>}>
             <Helmet>
-              <title>About Us - Tech10</title>
+              <title>About Us - Khatiz Mart</title>
               <meta
                 name="description"
-                content="Learn more about Tech10, a leading provider of gadgets and electronics in Bangladesh. Our mission is to bring the best technology to your fingertips with unbeatable prices and exceptional customer service."
+                content="Learn more about Khatiz Mart, a leading provider of gadgets and electronics in Bangladesh. Our mission is to bring the best technology to your fingertips with unbeatable prices and exceptional customer service."
               />
               <meta
                 name="keywords"
-                content="Tech10, About Us, Gadgets, Electronics, Tech Store, Bangladesh, Innovative Tech, Affordable Gadgets, Electronics Shopping"
+                content="Khatiz Mart, About Us, Gadgets, Electronics, Tech Store, Bangladesh, Innovative Tech, Affordable Gadgets, Electronics Shopping"
               />
               <link rel="canonical" href="/about" />
             </Helmet>
@@ -192,14 +192,14 @@ const router = createBrowserRouter(
         element={
           <Suspense fallback={<div></div>}>
             <Helmet>
-              <title>Contact Us - Tech10</title>
+              <title>Contact Us - Khatiz Mart</title>
               <meta
                 name="description"
-                content="Get in touch with Tech10 for inquiries, support, or feedback. Our customer service team is here to assist you with all your gadget and electronics needs."
+                content="Get in touch with Khatiz Mart for inquiries, support, or feedback. Our customer service team is here to assist you with all your gadget and electronics needs."
               />
               <meta
                 name="keywords"
-                content="Tech10, Contact Us, Customer Service, Support, Inquiries, Electronics, Gadgets, Tech Store, Bangladesh"
+                content="Khatiz Mart, Contact Us, Customer Service, Support, Inquiries, Electronics, Gadgets, Tech Store, Bangladesh"
               />
               <link rel="canonical" href="/contact" />
             </Helmet>

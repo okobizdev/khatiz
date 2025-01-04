@@ -8,7 +8,7 @@ const Checkout = () => {
   }, []);
   return (
     <>
-      <BradCumbs className={"bg-[#FEF6F6] md:py-7"} title={"Checkout Info"} />
+      {/* <BradCumbs className={"bg-[#FEF6F6] md:py-7"} title={"চেক আউট"} /> */}
       <CheckoutForm />
     </>
   );

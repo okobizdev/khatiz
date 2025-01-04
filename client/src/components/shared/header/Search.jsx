@@ -86,7 +86,7 @@ const Search = () => {
         onChange={(e) => setSearch(e.target.value)}
       />
       {/* <CiSearch className="text-xl absolute left-4 top-1/2 -translate-y-1/2" /> */}
-      <button className="bg-secendary text-white px-4 py-2 absolute right-3 rounded top-1/2 -translate-y-1/2 uppercase text-sm">
+      <button className="bg-primary text-white px-4 py-2 absolute right-3 rounded top-1/2 -translate-y-1/2 uppercase text-[12px]">
         {/* <FiSearch />  */} Search Here
       </button>
       {search && showList && (
