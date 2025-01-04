@@ -35,23 +35,23 @@ export const socialList = [
   {
     name: "facebook",
     logo: FaFacebookF,
-    link: "https://www.facebook.com/bdtechnic?mibextid=ZbWKwL",
+    link: "https://www.facebook.com/imdmonirul115?mibextid=ZbWKwL",
   },
-  {
-    name: "instagram",
-    logo: FaInstagram,
-    link: "https://www.instagram.com/tech10mirpur/profilecard/?igsh=MXQ0bWxwajFqY2lvaw==",
-  },
-  {
-    name: "youtube",
-    logo: FaYoutube,
-    link: "https://youtube.com/@bd-technic?si=3x3u_V4ir9VdWWlp",
-  },
-  {
-    name: "tiktok",
-    logo: FaTiktok,
-    link: "https://www.tiktok.com/@tech10mirpur?_t=8s7hZZV8xAf&_r=1",
-  },
+  // {
+  //   name: "instagram",
+  //   logo: FaInstagram,
+  //   link: "https://www.instagram.com/tech10mirpur/profilecard/?igsh=MXQ0bWxwajFqY2lvaw==",
+  // },
+  // {
+  //   name: "youtube",
+  //   logo: FaYoutube,
+  //   link: "https://youtube.com/@bd-technic?si=3x3u_V4ir9VdWWlp",
+  // },
+  // {
+  //   name: "tiktok",
+  //   logo: FaTiktok,
+  //   link: "https://www.tiktok.com/@tech10mirpur?_t=8s7hZZV8xAf&_r=1",
+  // },
 ];
 
 export const categoryList = [

@@ -105,7 +105,7 @@ const FixedCart = () => {
         <h4 className="text-sm font-inter text-center">{totalItems}</h4>
         <h4 className="text-xs font-inter text-center uppercase">items</h4>
       </Link>
-      <h4 className="flex items-center rounded-b-md mt-0.5 w-full text-white gap-x-0.5 justify-center px-4 py-0.5 bg-primary">
+      <h4 className="flex items-center mt-0.5 w-full text-white justify-center px-4 py-0.5 bg-primary">
         ৳ <span className="text-xs ml-1">{totalPrice.toFixed(0)}</span>
       </h4>
     </div>

@@ -6,7 +6,7 @@ module.exports = class Email {
     this.to = user.email;
     this.firstName = user.name.split(" ")[0];
     this.url = url;
-    this.from = `Tech10  <${process.env.EMAIL_FROM}>`;
+    this.from = `Khatiz Mart  <${process.env.EMAIL_FROM}>`;
   }
 
   newTransport() {
@@ -35,12 +35,12 @@ module.exports = class Email {
 
   async sendWelcome() {
     const html = `
-      <h1>Welcome to the Tech10  Family, ${this.firstName}!</h1>
+      <h1>Welcome to the Khatiz Mart  Family, ${this.firstName}!</h1>
       <p>We are excited to have you onboard.</p>
       <p>Click <a href="${this.url}">here</a> to get started.</p>
     `;
 
-    await this.send(html, "Welcome to the Tech10  Family!");
+    await this.send(html, "Welcome to the Khatiz Mart  Family!");
   }
 
   async sendPasswordReset() {
@@ -51,7 +51,7 @@ module.exports = class Email {
     <p><a href="${this.url}">Reset your password</a></p>
     <p>If you did not request a password reset, please ignore this email.</p>
     <p>Thanks,</p>
-    <p>The Tech10 Team</p>
+    <p>The Khatiz Mart Team</p>
   `;
 
     await this.send(
@@ -139,8 +139,8 @@ module.exports = class Email {
       </p>
       <p><strong>Sub-Total: ৳ ${order.totalCost}</strong></p>
       <p><strong>Order Status: ${order.orderStatus.toUpperCase()}</strong></p>
-      <p>Thanks for shopping with us!</p>
-      <p>Developed and powered by <a href='https://www.okobiz.com'>okobiz</a></p>
+      <p>Thanks for shopping with Khatiz Mart!</p>
+      <p>Website Developed by <a href='https://www.okobiz.com'>okobiz</a></p>
     `;
 
     await this.send(html, "Your Order Invoice");
@@ -243,8 +243,8 @@ module.exports = class Email {
           Order Status: ${order.orderStatus.toUpperCase()}
         </strong>
       </p>
-      <p>Thanks for shopping with us!</p>
-      <p>Developed and powered by <a href='https://www.okobiz.com'>okobiz</a></p>
+      <p>Thanks for shopping with Khatiz Mart!</p>
+      <p>Website Developed by <a href='https://www.okobiz.com'>okobiz</a></p>
     `;
 
     await this.send(html, "Your Order Invoice");

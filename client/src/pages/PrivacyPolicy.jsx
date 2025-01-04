@@ -87,12 +87,12 @@ const PrivacyPolicy = () => {
           </p>
           <p style={styles.paragraph}>
             <strong>Email:</strong>{" "}
-            <a href="mailto:tech10mirpur@gmail.com">tech10mirpur@gmail.com</a>
+            <a href="mailto:imdmonirul115@gmail.com">imdmonirul115@gmail.com</a>
           </p>
           <p style={styles.paragraph}>
             <strong>Address:</strong>{" "}
             <p className=" text-texthead text-sm">
-              136/3 mazar co-paretive market, mirpur-1,Dhaka-1216
+              Rampur, Po: Rampur Bazar Thana: Kalihati District: Tangail.
             </p>
           </p>
         </div>

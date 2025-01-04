@@ -47,7 +47,7 @@ const MiddleFooter = () => {
         <div className="w-full flex justify-between flex-wrap py-10 gap-10 md:gap-0">
           <div className="w-full md:w-1/3">
             <h3 className="text-base md:text-lg text-white font-semibold uppercase">
-              Tech10
+              Khatiz Mart
             </h3>
             <ul className="mt-3 flex flex-col gap-y-4 list-disc custom-list">
               {accountList.map((item, index) => (
@@ -66,7 +66,7 @@ const MiddleFooter = () => {
             <h3 className="text-base md:text-lg text-white font-semibold uppercase">
               Shop Categories
             </h3>
-            <ul className="mt-4 flex flex-col gap-y-4 list-disc custom-list overflow-y-auto max-h-40 scrollbar-thin scrollbar-thumb-[#FF8650] scrollbar-track-[#FF8650] hover:scrollbar-thumb-opacity-100 hover:scrollbar-track-opacity-100 scrollbar-thumb-opacity-0 scrollbar-track-opacity-0 transition-all">
+            <ul className="mt-4 flex flex-col gap-y-4 list-disc custom-list overflow-y-auto max-h-40 scrollbar-thin scrollbar-thumb-[#374151] scrollbar-track-[#374151] hover:scrollbar-thumb-opacity-100 hover:scrollbar-track-opacity-100 scrollbar-thumb-opacity-0 scrollbar-track-opacity-0 transition-all">
               {categories.map((item, index) => (
                 <li key={index}>
                   <Link

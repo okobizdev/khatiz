@@ -25,15 +25,15 @@ const ContactInfo = () => {
                     Dhaka Office
                   </h4>
                   <p className="mt-4 text-texthead text-sm">
-                    136/3 mazar co-paretive market, mirpur-1,Dhaka-1216
+                    Rampur, Po: Rampur Bazar Thana: Kalihati District: Tangail.
                   </p>
                 </div>
                 <div className="mt-6">
                   <Link
-                    to={"mailto:tech10mirpur@gmail.com"}
+                    to={"mailto:imdmonirul115@gmail.com"}
                     className="text-sm text-texthead mb-1 block hover:text-danger"
                   >
-                    tech10mirpur@gmail.com
+                    imdmonirul115@gmail.com
                   </Link>
                   <Link
                     to={"tel:01954218918"}

@@ -38,7 +38,7 @@ const LatestSale = lazy(() => import("./components/shop/LatestSale"));
 const OfferSale = lazy(() => import("./components/shop/OfferSale"));
 
 // const baseApi = "http://localhost:8000/api/v1";
-const baseApi = "https://servermain.nexlinbd.com/api/v1";
+const baseApi = "https://myserver.khatizmart.com/api/v1";
 
 
 

@@ -140,8 +140,8 @@ const Order = () => {
           {
             headers: {
               "Content-Type": "application/json",
-              "Api-Key": "mstshryvc9q8bkrz3iu431uuvo2c39tv",
-              "Secret-Key": "iksacduggxpserl2x9nh6str",
+              "Api-Key": "4zwphwagj79axlrtjc9a8efjksgb85tt",
+              "Secret-Key": "rmzeer6xk0sc8xc4rutbjawn",
             },
           }
         );
@@ -284,8 +284,8 @@ const Order = () => {
     <div class="header">
       <h1>INVOICE</h1>
       <img src=${logo} alt="Company Logo" width="120" />
-      <p class="company-info">Address: 136/3 mazar co-paretive market, mirpur-1, Dhaka-1216</p>
-      <p class="company-info">Phone: 01954218918 | Email: tech10mirpur@gmail.com</p>
+      <p class="company-info">Address: Rampur, Po: Rampur Bazar Thana: Kalihati District: Tangail.</p>
+      <p class="company-info">Phone: 01711142955 | Email: imdmonirul115@gmail.com</p>
     </div>
 
     <div class="invoice-details">
@@ -362,7 +362,7 @@ const Order = () => {
     <div class="footer">
       <p>Thank you for your order!</p>
       <p>If you have any questions about this invoice, please contact</p>
-      <p>Tech10, Phone: 01954218918, Email: tech10mirpur@gmail.com</p>
+      <p>Khatiz Mart, Phone: 01711142955, Email: imdmonirul115@gmail.com</p>
       
     </div>
   </div>
@@ -449,24 +449,7 @@ const Order = () => {
         });
       },
     },
-    // {
-    //   title: "Total Price",
-    //   dataIndex: "totalCost",
-    //   key: "totalCost",
-    //   render: (text, record) => {
-    //     const isFreeShipping = record.products.every(
-    //       (product) => product.option?.freeShipping === true
-    //     );
-    //     const shippingCost = calculateDeliveryCharge(
-    //       record.shippingCost,
-    //       isFreeShipping
-    //     );
-
-    //     const priceAfterShipping = Math.round(record.totalCost - shippingCost);
-
-    //     return `${priceAfterShipping} Taka`;
-    //   },
-    // },
+    
     {
       title: "Delivery Charge",
       key: "deliveryCharge",

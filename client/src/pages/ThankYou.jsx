@@ -63,18 +63,18 @@ const ThankYou = () => {
               </h4>
               <h4 className="text-lg mt-5 text-center flex justify-center text-green-600">
                 <Link
-                  to={"tel:01954218918"}
+                  to={"tel:01711142955"}
                   className="flex items-center gap-x-2"
                 >
-                  <FaPhoneAlt /> 01954218918
+                  <FaPhoneAlt /> 01711142955
                 </Link>
               </h4>
               <h4 className="text-base mt-5 text-center flex justify-center text-texthead">
                 <Link
-                  to={"mailto:tech10mirpur@gmail.com"}
+                  to={"mailto:imdmonirul115@gmail.com"}
                   className="flex items-center gap-x-2"
                 >
-                  <MdOutlineMail /> tech10mirpur@gmail.com
+                  <MdOutlineMail /> imdmonirul115@gmail.com
                 </Link>
               </h4>
               <p className="text-center mt-5">আপনি আরো পণ্য কিনতে</p>

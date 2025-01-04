@@ -15,7 +15,6 @@ import React, { useState, useEffect } from "react";
 import axios from "../Components/Axios";
 import { UploadOutlined } from "@ant-design/icons";
 
-
 const UploadBanner = () => {
   const [brandForm] = Form.useForm();
   const [banners, setBanners] = useState([]);
@@ -82,16 +81,16 @@ const UploadBanner = () => {
         <img src={text} alt="banner" style={{ width: 50, height: 50 }} />
       ),
     },
-    {
-      title: "Title",
-      dataIndex: "title",
-      key: "title",
-    },
-    {
-      title: "Sub Title",
-      dataIndex: "subTitle",
-      key: "subTitle",
-    },
+    // {
+    //   title: "Title",
+    //   dataIndex: "title",
+    //   key: "title",
+    // },
+    // {
+    //   title: "Sub Title",
+    //   dataIndex: "subTitle",
+    //   key: "subTitle",
+    // },
     {
       title: "Link",
       dataIndex: "link",
@@ -138,7 +137,7 @@ const UploadBanner = () => {
   const getBannerSizeInstructions = (type) => {
     switch (type) {
       case "Main Banner":
-        return "Main Banner = 690 x 360px";
+        return "Main Banner = 1280 x 550px";
       case "Deals of the Week":
         return "Deals of the Week = 402 x 706px";
       case "New Release":
@@ -162,27 +161,8 @@ const UploadBanner = () => {
               layout="vertical"
             >
               <Form.Item
-                label="Banner Title"
-                name="title"
-                rules={[
-                  { required: true, message: "Please input the Banner name!" },
-                ]}
-              >
-                <Input />
-              </Form.Item>
-              <Form.Item
                 layout="vertical"
-                label="Sub Title"
-                name="subTitle"
-                rules={[
-                  { required: true, message: "Please input the Sub Title!" },
-                ]}
-              >
-                <Input />
-              </Form.Item>
-              <Form.Item
-                layout="vertical"
-                label="Product Link (https://tech10bd.com/) এর পর থেকে সব লিংক কপি করে দিবেন"
+                label="Product Link (https://khatizmart.com/) এর পর থেকে সব লিংক কপি করে দিবেন"
                 name="link"
                 rules={[
                   { required: true, message: "Please input the Product Link!" },
