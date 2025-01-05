@@ -31,11 +31,26 @@ const Navbar = () => {
   const [categoryActive, setCategoryActive] = useState(false);
   const [categories, setCategories] = useState([]);
   const [data, setData] = useState({});
+  const [currentText, setCurrentText] = useState(0);
   const dispatch = useDispatch();
   const navigate = useNavigate();
 
   const [windowWidth, setWindowWidth] = useState(window.innerWidth);
   const baseApi = useContext(ApiContext);
+
+  const texts = [
+    "Welcome To Khatiz Mart",
+    "Your One-Stop Shop for Quality Products",
+    "Explore Amazing Deals Everyday!",
+  ];
+
+  useEffect(() => {
+    const interval = setInterval(() => {
+      setCurrentText((prevText) => (prevText + 1) % texts.length);
+    }, 3000); // ৩ সেকেন্ড পর টেক্সট পরিবর্তন হবে
+    return () => clearInterval(interval); // কম্পোনেন্ট আনমাউন্ট হলে ক্লিনআপ
+  }, []);
+
   useEffect(() => {
     const handleResize = () => {
       setWindowWidth(window.innerWidth);
@@ -135,7 +150,7 @@ const Navbar = () => {
                 className="text-xl cursor-pointer"
               />
             </h2>
-            <ul className=" flex flex-col">
+            <ul className="flex flex-col">
               {menusList.map((item, index) => (
                 <li key={index}>
                   <Link
@@ -153,7 +168,7 @@ const Navbar = () => {
             <h2 className="text-lg font-medium text-texthead  items-center justify-between hidden  pb-5 ">
               Categories
             </h2>
-            <ul className=" flex  flex-col min-h-[500px] relative overflow-hidden">
+            <ul className="flex flex-col min-h-[500px] relative overflow-hidden">
               {/* {console.log("Categories:", categories)} */}
               {categories.map((category) => (
                 <li
@@ -478,8 +493,8 @@ const Navbar = () => {
 
               <div className="flex items-center justify-between gap-10 lg:gap-14">
                 <Link to="/" className="flex items-center">
-                  <div className="py-2 flex items-center">
-                    <img src={logo} alt="Logo" className="w-28 md:w-20" />
+                  <div className="flex items-center">
+                    <img src={logo} alt="Logo" className="w-28 lg:w-16 " />
                   </div>
                 </Link>
                 {/* Search Bar for Desktop */}
@@ -495,9 +510,9 @@ const Navbar = () => {
                 </div>
               </div>
 
-              <div className="hidden md:flex  font-semibold">
-                {/* <Search /> */}
-                Welcome To Khatiz Mart
+              <div className="hidden lg:flex  text-sm">
+                {texts[currentText]}
+                {/* Welcome To Khatiz Mart */}
               </div>
 
               <div className="hidden md:flex items-center space-x-4">
@@ -538,10 +553,10 @@ const Navbar = () => {
           </div>
           {/* </Containar> */}
 
-          <div className="border-t border-t-gray-600 py-2 hidden sm:block bg-primary">
+          <div className="border-t border-t-gray-600 hidden sm:block bg-primary">
             {/* <Containar> */}
             <div className="flex justify-between max-w-[900px] lg:max-w-screen-lg xl:max-w-screen-xl  mx-auto">
-              <ul className="hidden sm:flex items-center gap-x-5 xl:gap-x-10 uppercase px-5 xl:px-10 py-3">
+              <ul className="hidden sm:flex items-center gap-x-5 xl:gap-x-10 uppercase px-5 xl:px-10">
                 {menusList.map((item, index) => (
                   <li key={index}>
                     <NavLink

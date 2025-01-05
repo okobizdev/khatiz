@@ -528,7 +528,7 @@ const MobileNavbar = () => {
                           : "font-medium text-sm   duration-200 text-white"
                       }
                     >
-                      {item.name}
+                      {item.name} 
                     </NavLink>
                   </li>
                 ))}

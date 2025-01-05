@@ -53,7 +53,7 @@ const Feature = () => {
     <section className="pt-14 lg:pt-28 font-inter px-5 2xl:px-0">
       <Containar className="">
         <div className="px-2 border">
-          <h3 className="lg:text-2xl text-[16px] xl:text-[18px] uppercase font-semibold text-gray-600 mt-1">
+          <h3 className="text-[16px] xl:text-[18px] uppercase font-semibold text-gray-600 mt-1">
             All Categories
           </h3>
         </div>

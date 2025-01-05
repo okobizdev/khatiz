@@ -55,7 +55,7 @@ const Banner = () => {
       transition={{ duration: 0.5 }}
       className="font-inter block"
     >
-      <div className="max-w-screen-xl mx-auto mt-5">
+      <div className="max-w-screen-xl mx-auto">
         <section className="relative banner-part">
           <Swiper
             modules={[Navigation, Pagination, Autoplay]}
@@ -80,7 +80,7 @@ const Banner = () => {
               <SwiperSlide key={item?._id}>
                 <div className="overflow-hidden relative">
                   {currentSlide === i && (
-                    <div className="w-full h-[250px] lg:h-[550px]">
+                    <div className="w-full">
                       <motion.img
                         key={i}
                         className="w-full h-full object-fit cursor-pointer"
