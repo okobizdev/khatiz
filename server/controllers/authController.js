@@ -55,10 +55,7 @@ exports.forgotPasswordController = catchAsync(async (req, res, next) => {
   await user.save({ validateBeforeSave: false });
 
   try {
-    const resetURL = `${req.protocol}://${req.get("host")}${
-      process.env.BASE_URL
-    }auth/resetPassword/${resetToken}`;
-
+    const resetURL = `http://localhost:5173/resetPassword/${resetToken}`;
     await new Email(user, resetURL).sendPasswordReset();
 
     res.status(200).json({

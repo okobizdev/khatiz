@@ -1,27 +1,34 @@
 import React, { useEffect, useState } from "react";
-import { LockOutlined, UserOutlined } from "@ant-design/icons";
+import {
+  EyeInvisibleOutlined,
+  EyeTwoTone,
+  LockOutlined,
+  UserOutlined,
+} from "@ant-design/icons";
 import { Button, Checkbox, Form, Input, message } from "antd";
 import { Link, useNavigate } from "react-router-dom";
 import axios from "../Components/Axios";
 import { useDispatch, useSelector } from "react-redux";
 import { activeUser } from "../Slices/userSlices";
+
 const Login = () => {
   const [loading, setLoading] = useState(false);
+  const [passwordVisible, setPasswordVisible] = useState(false);
   const navigate = useNavigate();
   const dispatch = useDispatch();
   const selectore = useSelector((state) => state);
+
   useEffect(() => {
-    // console.log(selectore?.users?.userValue?.data?.user?.email);
-    if (selectore?.users?.status == "You are logged in successfully") {
+    if (selectore?.users?.status === "You are logged in successfully") {
       return navigate("/dashboard");
     }
     if (
-      selectore?.users?.userValue?.data?.user?.email == undefined ||
-      selectore?.users?.userValue?.data?.user?.email == null
+      selectore?.users?.userValue?.data?.user?.email === undefined ||
+      selectore?.users?.userValue?.data?.user?.email === null
     ) {
       return navigate("/");
     }
-  }, []);
+  }, [selectore, navigate]);
 
   const onFinish = async (values) => {
     setLoading(true);
@@ -30,7 +37,6 @@ const Login = () => {
 
       localStorage.setItem("user", JSON.stringify(response.data));
       dispatch(activeUser(response?.data));
-      // console.log(response?.data?.data?.user?.role);
 
       setTimeout(() => {
         if (response?.data?.data?.user?.role === "aklogicAdmin") {
@@ -47,10 +53,11 @@ const Login = () => {
       setLoading(false);
     }
   };
+
   return (
     <div className="flex justify-center flex-col items-center h-screen">
-      <div className="md:w-[500px] mx-auto border p-10 rounded-md">
-        <h1 className="text-2xl my-2">Login</h1>
+      <div className="md:w-[500px] mx-auto border p-10 mb-16 rounded-md">
+        <h1 className="text-2xl my-2 mb-5">Login</h1>
         <Form
           name="normal_login"
           className="login-form"
@@ -70,7 +77,7 @@ const Login = () => {
           >
             <Input
               prefix={<UserOutlined className="site-form-item-icon" />}
-              placeholder="email"
+              placeholder="Email"
             />
           </Form.Item>
           <Form.Item
@@ -82,10 +89,13 @@ const Login = () => {
               },
             ]}
           >
-            <Input
+            <Input.Password
               prefix={<LockOutlined className="site-form-item-icon" />}
-              type="password"
               placeholder="Password"
+              iconRender={(visible) =>
+                visible ? <EyeTwoTone /> : <EyeInvisibleOutlined />
+              }
+              visibilityToggle={true}
             />
           </Form.Item>
           <Form.Item>
@@ -93,26 +103,37 @@ const Login = () => {
               <Checkbox>Remember me</Checkbox>
             </Form.Item>
 
-            <a className="login-form-forgot text-primary" href="">
+            <Link
+              to="/forgotpassword"
+              className="login-form-forgot text-primary"
+            >
               Forgot password
-            </a>
+            </Link>
           </Form.Item>
           <Form.Item>
             <Button
               type="primary"
               htmlType="submit"
               className="login-form-button w-full bg-primary"
+              loading={loading}
             >
               Log in
             </Button>
-            Or{" "}
-            <a className="text-primary" href="">
-              register now!
-            </a>
           </Form.Item>
         </Form>
       </div>
+      <h1>
+        Developed by{" "}
+        <Link
+          className="font-bold text-black mt-10"
+          target="_blanck"
+          to={"https://okobiz.com"}
+        >
+          okobiz
+        </Link>
+      </h1>
     </div>
   );
 };
+
 export default Login;
